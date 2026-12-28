@@ -1,0 +1,9 @@
+# Secrets
+.env
+
+# Local data: bot state, audit log, edited demo data, WhatsApp session
+data/
+auth_info/
+
+node_modules/
+*.log

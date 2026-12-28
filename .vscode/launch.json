@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Simulate (no WhatsApp)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/simulate.js",
+      "cwd": "${workspaceFolder}",
+      "runtimeArgs": ["--disable-warning=ExperimentalWarning"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run WhatsApp bot",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/index.js",
+      "cwd": "${workspaceFolder}",
+      "runtimeArgs": ["--disable-warning=ExperimentalWarning"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

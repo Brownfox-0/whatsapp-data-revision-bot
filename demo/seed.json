@@ -1,0 +1,36 @@
+{
+  "events": [
+    { "id": 1, "title": "Demo Science Olympiad (DSO) 2027 Provinsi Sumatera Selatan" },
+    { "id": 2, "title": "Demo Science Olympiad (DSO) 2027 Provinsi Kalimantan Utara" },
+    { "id": 3, "title": "Demo Science Olympiad (DSO) 2026 Provinsi Sumatera Selatan" },
+    { "id": 4, "title": "Demo Science Olympiad (DSO) 2027 Provinsi Kalimantan Barat" },
+    { "id": 5, "title": "Demo Language Challenge (DLC) 2027 Provinsi Bali" }
+  ],
+  "bidangPerJenjang": {
+    "SD": ["Matematika", "IPA", "Bahasa Inggris"],
+    "SMP": ["Matematika", "IPA", "IPS", "Bahasa Inggris"],
+    "SMA": ["Matematika", "Fisika", "Kimia", "Biologi", "Bahasa Inggris"]
+  },
+  "akun": [
+    { "idAkun": 101, "nama": "Budi Contoh", "email": "budi@example.com", "nomor": "628000000101", "sekolah": "SMP Contoh 1", "tglLahir": "2013-04-12", "jenisKelamin": "Laki-laki" },
+    { "idAkun": 102, "nama": "Siti Contoh", "email": "siti.a@example.com", "nomor": "628000000102", "sekolah": "SMP Contoh 2", "tglLahir": "2012-09-30", "jenisKelamin": "Perempuan" },
+    { "idAkun": 103, "nama": "Siti Contoh", "email": "siti.b@example.com", "nomor": "628000000103", "sekolah": "SD Contoh 5", "tglLahir": "2016-01-08", "jenisKelamin": "Perempuan" },
+    { "idAkun": 104, "nama": "Andi Sampel", "email": "andi@example.com", "nomor": "628000000104", "sekolah": "SMA Contoh 1", "tglLahir": "2010-07-21", "jenisKelamin": "Laki-laki" },
+    { "idAkun": 105, "nama": "Dewi Sampel", "email": "dewi@example.com", "nomor": "628000000105", "sekolah": "SMA Contoh 3", "tglLahir": "2009-11-02", "jenisKelamin": "Perempuan" },
+    { "idAkun": 106, "nama": "Rina Bersama", "email": "bersama@example.com", "nomor": "628000000106", "sekolah": "SMP Contoh 4", "tglLahir": "2013-03-03", "jenisKelamin": "Perempuan" }
+  ],
+  "pendaftaran": [
+    { "idPendaftaran": 1001, "eventId": 1, "idAkun": 101, "kelasId": 8, "bidang": "Matematika", "jenjang": "SMP" },
+    { "idPendaftaran": 1002, "eventId": 1, "idAkun": 101, "kelasId": 8, "bidang": "IPA", "jenjang": "SMP" },
+    { "idPendaftaran": 1003, "eventId": 1, "idAkun": 102, "kelasId": 9, "bidang": "Bahasa Inggris", "jenjang": "SMP" },
+    { "idPendaftaran": 1004, "eventId": 1, "idAkun": 103, "kelasId": 5, "bidang": "IPA", "jenjang": "SD" },
+    { "idPendaftaran": 1005, "eventId": 1, "idAkun": 104, "kelasId": 11, "bidang": "Fisika", "jenjang": "SMA" },
+    { "idPendaftaran": 1006, "eventId": 1, "idAkun": 106, "kelasId": 8, "bidang": "IPS", "jenjang": "SMP" },
+    { "idPendaftaran": 1007, "eventId": 1, "idAkun": 106, "kelasId": 7, "bidang": "IPA", "jenjang": "SMP", "nama": "Rani Bersama" },
+    { "idPendaftaran": 1008, "eventId": 2, "idAkun": 101, "kelasId": 8, "bidang": "Matematika", "jenjang": "SMP" },
+    { "idPendaftaran": 1009, "eventId": 2, "idAkun": 105, "kelasId": 12, "bidang": "Kimia", "jenjang": "SMA" },
+    { "idPendaftaran": 1010, "eventId": 3, "idAkun": 104, "kelasId": 10, "bidang": "Matematika", "jenjang": "SMA" },
+    { "idPendaftaran": 1011, "eventId": 4, "idAkun": 105, "kelasId": 12, "bidang": "Biologi", "jenjang": "SMA" },
+    { "idPendaftaran": 1012, "eventId": 5, "idAkun": 102, "kelasId": 9, "bidang": "Bahasa Inggris", "jenjang": "SMP" }
+  ]
+}

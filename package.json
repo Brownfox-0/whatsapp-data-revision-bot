@@ -1,0 +1,23 @@
+{
+  "name": "whatsapp-data-revision-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WhatsApp bot that lets admins revise participant data via chat, with confirmation, whitelisting, and audit logging. Runs on fake demo data.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/index.js",
+    "simulate": "node --disable-warning=ExperimentalWarning scripts/simulate.js",
+    "reset-demo": "node scripts/resetDemo.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/bot.test.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.2.4",
+    "dotenv": "^18.0.10",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

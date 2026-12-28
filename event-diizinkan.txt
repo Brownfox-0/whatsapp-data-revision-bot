@@ -1,0 +1,7 @@
+# Events the bot is allowed to edit. One event per line:  ID | NAME
+# The file is re-read on every check, so changes apply without a restart.
+# If this file is empty or missing, the bot rejects ALL changes.
+
+1 | Demo Science Olympiad (DSO) 2027 Provinsi Sumatera Selatan
+2 | Demo Science Olympiad (DSO) 2027 Provinsi Kalimantan Utara
+3 | Demo Science Olympiad (DSO) 2026 Provinsi Sumatera Selatan
